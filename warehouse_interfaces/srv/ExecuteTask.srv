@@ -1,0 +1,10 @@
+# Request
+string transfer_id
+string task_id
+string task_type
+string object_id
+
+---
+# Response
+bool accepted
+string message

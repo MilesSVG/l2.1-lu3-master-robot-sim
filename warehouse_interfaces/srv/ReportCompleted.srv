@@ -1,0 +1,11 @@
+# Request
+string transfer_id
+string task_id
+string robot_id
+bool success
+string message
+
+---
+# Response
+bool acknowledged
+string message

@@ -1,0 +1,20 @@
+# ROS2 build bestanden
+build/
+install/
+log/
+
+# C++ build bestanden
+*.o
+*.so
+*.a
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Tijdelijke bestanden
+*~

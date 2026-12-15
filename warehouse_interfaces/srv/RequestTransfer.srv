@@ -1,0 +1,10 @@
+# Request
+string robot_id
+string destination_zone
+string object_id
+
+---
+# Response
+bool accepted
+string transfer_id
+string message
