@@ -11,6 +11,7 @@ find_package(rclcpp REQUIRED)
 find_package(warehouse_interfaces REQUIRED)
 
 add_executable(master_node src/master_node.cpp)
+
 target_include_directories(master_node PUBLIC
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
   $<INSTALL_INTERFACE:include/${PROJECT_NAME}>)

@@ -31,9 +31,13 @@ rosdep install --from-paths src --ignore-src -r -y
 colcon build
 ```
 
-`source install/setup.bash`
+in een nieuwe terminal, navigeer naar de workspace:
+```
+source install/setup.bash
+```
 
-# l2.1-lu3-master-robot-sim
-# l2.1-lu3-master-robot-sim
-# l2.1-lu3-master-robot-sim
-# l2.1-lu3-master-robot-sim
+
+# interfaces
+# master
+# logging
+# robot
