@@ -37,7 +37,31 @@ source install/setup.bash
 ```
 
 
-# interfaces
-# master
-# logging
-# robot
+# Interfaces
+## Messages
+### Lock State
+Publiceert vanuit de master de huidige sluisstatus.
+
+### Log Event
+Logging die door zowel de robots als de master gebruikt kunnen worden.
+
+### Robot Status
+Statusupdates die gepubliceerd worden door de robots
+
+## Services
+### Execute Task
+nog niet geimplementeerd
+
+### Report Completed
+Een robot geeft aan bij de master of een taak is voltooid
+
+### Request Transfer
+Een robot vraagt aan bij de master om iets af te zetten bij de sluis.
+
+
+# Logging
+nog niet geimplementeerd
+
+# Master
+
+# Robot
